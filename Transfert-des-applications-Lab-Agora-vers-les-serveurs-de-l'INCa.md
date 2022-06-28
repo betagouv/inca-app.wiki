@@ -1,4 +1,3 @@
-Welcome to the inca-app wiki!
 ## Outil de gestion des questionnaires (Tell Me)
 
 ### Synchrone
