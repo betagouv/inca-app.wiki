@@ -20,6 +20,8 @@
 
 ## Outil de gestion des mise en relation (Lab Agora App)
 
+### Synchrone
+
 1. Définition d'une stratégie de mise à jour
 2. Explication de la structure de l'application
 3. Déploiement de l'application
