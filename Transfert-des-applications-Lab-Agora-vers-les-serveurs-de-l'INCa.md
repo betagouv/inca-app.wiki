@@ -1,5 +1,7 @@
 ## Outil de gestion des questionnaires (Tell Me)
 
+**Durée prévue :** 3 jours.
+
 ### Synchrone
 
 1. Définition d'une stratégie de mise à jour
@@ -18,7 +20,9 @@
 - Rédaction de la documentation
 - Lien de redirection ou mise à jour de la communication ? (Élise / Élodie)
 
-## Outil de gestion des mise en relation (Lab Agora App)
+## Outil de gestion des mises en relation (Lab Agora App)
+
+**Durée prévue :** 2 jours.
 
 ### Synchrone
 
