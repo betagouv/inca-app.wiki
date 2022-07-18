@@ -13,7 +13,7 @@
 7. Test du système de sauvegarde et de restauration des données
 8. Transfert du nom de domaine ?
 9. Binding du sous-domaine `e-cancer.fr`
-10. Tâches annexes dépendantes des décisions à prendre
+10. Tâches annexes dépendantes des décisions prises
 
 ### Asynchrone
 
@@ -32,7 +32,7 @@
 4. Mise en place d'un système de sauvegarde et de restauration des données
 5. Test du système de sauvegarde et de restauration des données
 6. Binding du sous-domaine `e-cancer.fr`
-7. Tâches annexes dépendantes des décisions à prendre
+7. Tâches annexes dépendantes des décisions prises
 
 ### Asynchrone
 
